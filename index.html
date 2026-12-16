@@ -15,7 +15,7 @@
       <header class="header">
         <p class="brand">Konselit</p>
         <h1>VI Base Privacy Policy</h1>
-        <p class="meta">Last updated: November 25, 2026</p>
+        <p class="meta">Last updated: December 16, 2026</p>
         <p class="lede">
           This Privacy Policy describes how Konselit ("we", "us", or "our") handles information in
           connection with the VI Base mobile application for Android and iOS (package
@@ -49,8 +49,8 @@
         <h2>1. Overview</h2>
         <p>
           VI Base is a GTA VI companion app with a curated news feed, reference catalogue
-          (vehicles, weapons, characters, cheats), an interactive Leonida map, countdown tools,
-          local collections, and optional notifications. To operate the app we use first-party
+          (vehicles, weapons, characters, cheats), an interactive Leonida map, a collectibles
+          tracker, a daily featured pick, local collections, and optional notifications. To operate the app we use first-party
           backend services and third-party advertising, analytics, messaging, and content-delivery
           providers.
         </p>
@@ -88,8 +88,9 @@
             loaded from third-party hosts).
           </li>
           <li>
-            <strong>Local on-device data</strong> such as saved collections, preferences, and cached
-            remote configuration (stored on your device; not used as an account).
+            <strong>Local on-device data</strong> such as saved collections, collectibles you mark as
+            found, recently viewed entries, preferences, cached map tiles, and cached remote
+            configuration (stored on your device; not used as an account).
           </li>
           <li>
             <strong>Advertising-related data</strong> processed by third-party ad providers according
@@ -168,15 +169,22 @@
           are not used as a substitute for a personal account. You can usually revoke notification
           permission in your device settings.
         </p>
+        <p>
+          The optional daily “Today’s Pick” reminder is scheduled locally on your device and does not
+          send information to us. On iOS, a news notification may download the article’s preview
+          image from the content host so it can be shown in the notification.
+        </p>
       </section>
 
       <section id="map-and-content">
         <h2>6. Map and remote content</h2>
         <p>
-          When you use the Leonida map or browse remote feed / catalogue-related media, the app may
-          request images, tiles, icons, or JSON from our backends and from third-party content hosts
-          (for example map tile / icon CDNs). Those hosts may receive standard technical request
-          data such as IP address and user-agent as part of normal network delivery.
+          Map markers and collectible data are built into the app. When you use the Leonida map,
+          map tile images are downloaded from a third-party map host the first time you view an
+          area and are then cached on your device. When you browse the feed or catalogue-related
+          media, the app may request images or JSON from our backends and from third-party content
+          hosts. Those hosts may receive standard technical request data such as IP address and
+          user-agent as part of normal network delivery.
         </p>
         <p>
           The map does <strong>not</strong> use your device GPS to place you on the map. Marker
@@ -191,10 +199,9 @@
           third-party providers, which currently include:
         </p>
         <ul>
-          <li>Google AdMob (including App Open ads and Google bidding through Unity LevelPlay)</li>
-          <li>
-            Unity LevelPlay / ironSource (including interstitial ads, native feed ads, and mediation)
-          </li>
+          <li>Google AdMob (App Open ads, native ads in the news feed, and Google bidding through Unity LevelPlay)</li>
+          <li>Unity LevelPlay / ironSource (interstitial ads and mediation)</li>
+          <li>Unity Ads (integrated through LevelPlay)</li>
           <li>Meta Audience Network (integrated through LevelPlay)</li>
         </ul>
         <p>
@@ -254,6 +261,13 @@
           interface for advertising. VI Base uses Google User Messaging Platform (UMP) where
           required. On supported devices, Profile may show a “Privacy choices” control when UMP
           indicates that privacy options are required.
+        </p>
+        <p>
+          On iOS, VI Base uses Apple’s App Tracking Transparency (ATT) framework. The app asks for
+          your permission before advertising partners may access your device’s advertising identifier
+          (IDFA) to show more relevant ads. If you decline, the app works the same and the identifier
+          is not shared; you can change this at any time in iOS Settings &gt; Privacy &amp; Security
+          &gt; Tracking.
         </p>
         <p>
           Your advertising choices may affect whether personalized or non-personalized ads are
@@ -364,7 +378,7 @@
         <p>
           <strong>Publisher:</strong> Konselit<br />
           <strong>App:</strong> VI Base<br />
-          <strong>Android package:</strong> <code>com.konselit.vibase</code><br />
+          <strong>Android package / iOS bundle ID:</strong> <code>com.konselit.vibase</code><br />
           <strong>Privacy contact:</strong>
           <a href="mailto:konselit@gmail.com">konselit@gmail.com</a>
         </p>
